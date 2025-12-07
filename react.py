@@ -17,8 +17,6 @@ tools = [TavilySearch(), triple]
 
 llm = ChatOpenAI(model="gpt-4o-mini", temperature=0).bind_tools(tools)
 
-response = llm.invoke("What is triple the number of the months in a year?")
-print(response)
 
 
 
